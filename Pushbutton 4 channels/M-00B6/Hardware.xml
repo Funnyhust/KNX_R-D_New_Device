@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KNX xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedBy="ETS5" ToolVersion="5.7.743.36956" xmlns="http://knx.org/xml/project/20">
+  <ManufacturerData>
+    <Manufacturer RefId="M-00B6">
+      <Hardware>
+        <Hardware Id="M-00B6_H-0000005-1" Name="Pushbutton 4 channels" SerialNumber="0000005" VersionNumber="1" BusCurrent="15" HasIndividualAddress="true" HasApplicationProgram="true" RFRxCapabilities="Ready" RFTxCapabilities="Ready">
+          <Products>
+            <Product Id="M-00B6_H-0000005-1_P-EK.2DEA2.2DTP" Text="Pushbutton 4 channels" OrderNumber="EK-EA2-TP" IsRailMounted="false" VisibleDescription="Pushbutton 4 channels" DefaultLanguage="en-US" Hash="W/d9xLEOZRH4XVYHvmxPqNcpYwU=">
+              <RegistrationInfo RegistrationStatus="Registered" RegistrationDate="2014-02-05" RegistrationSignature="nFnN9Jjc/IsDhabwIzufJbX4WDRc0icaKc5rSLXzmY+A5bmiLqpGrpcJ8GPQO4AFCkDIVtJS2JaItrndj3fgzlPs80atP5F/duWFFufZwtcnjG6dAa5necDxf+KXxlFDtZL/YOtZzzNZQNcjGEzqtS53a8GjMf78fuhfKoS1SJI=" />
+            </Product>
+          </Products>
+          <Hardware2Programs>
+            <Hardware2Program Id="M-00B6_H-0000005-1_HP-4541-01-61DF" MediumTypes="MT-0" Hash="NyCmHIXbyCyojyqlfV8onKJzGrc=">
+              <ApplicationProgramRef RefId="M-00B6_A-4541-01-61DF" />
+              <RegistrationInfo RegistrationStatus="Registered" RegistrationNumber="2014/11278" RegistrationDate="2014-02-05" RegistrationSignature="VHUkw+wHF1oZiYTa9l0kFEFWlhgtJi0jPMc4hWD1A+rIWYfgPW1egB0uHEIE8YHHLJQhl9hiaQcMIEdBlfPusVWiH1HiVHlZ5Vzra8oacqwquVaBAh7OYFmo+ZLcZRDrxanRv1A8JmJR6k1CIn4bKurPtLQf8ASi34+alxqmmEE=" />
+            </Hardware2Program>
+          </Hardware2Programs>
+        </Hardware>
+      </Hardware>
+      <Languages>
+        <Language Identifier="en-US">
+          <TranslationUnit RefId="M-00B6_H-0000005-1_P-EK.2DEA2.2DTP">
+            <TranslationElement RefId="M-00B6_H-0000005-1_P-EK.2DEA2.2DTP">
+              <Translation AttributeName="Text" Text="Pushbutton 4 channels" />
+              <Translation AttributeName="VisibleDescription" Text="Pushbutton 4 channels" />
+            </TranslationElement>
+          </TranslationUnit>
+        </Language>
+      </Languages>
+    </Manufacturer>
+  </ManufacturerData>
+</KNX>

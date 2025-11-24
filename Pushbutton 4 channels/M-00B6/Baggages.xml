@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KNX xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedBy="ETS5" ToolVersion="5.7.743.36956" xmlns="http://knx.org/xml/project/20">
+  <ManufacturerData>
+    <Manufacturer RefId="M-00B6">
+      <Baggages>
+        <Baggage TargetPath="" Name="Tastiera 1-EA2.png" Id="M-00B6_BG--Tastiera.201.2DEA2.2Epng" FileIntegrity="00000000">
+          <FileInfo TimeInfo="2013-07-13T17:10:45" ReadOnly="true" />
+        </Baggage>
+        <Baggage TargetPath="" Name="Tastiera 2-EA2.png" Id="M-00B6_BG--Tastiera.202.2DEA2.2Epng" FileIntegrity="00000000">
+          <FileInfo TimeInfo="2013-07-13T17:29:54" ReadOnly="true" />
+        </Baggage>
+        <Baggage TargetPath="" Name="Tastiera 3-EA2.png" Id="M-00B6_BG--Tastiera.203.2DEA2.2Epng" FileIntegrity="00000000">
+          <FileInfo TimeInfo="2013-07-13T17:02:59" ReadOnly="true" />
+        </Baggage>
+        <Baggage TargetPath="" Name="Tastiera 4-EA2.png" Id="M-00B6_BG--Tastiera.204.2DEA2.2Epng" FileIntegrity="00000000">
+          <FileInfo TimeInfo="2013-07-13T17:05:16" ReadOnly="true" />
+        </Baggage>
+        <Baggage TargetPath="" Name="Tastiera 5-EA2.png" Id="M-00B6_BG--Tastiera.205.2DEA2.2Epng" FileIntegrity="00000000">
+          <FileInfo TimeInfo="2013-07-13T17:08:08" ReadOnly="true" />
+        </Baggage>
+      </Baggages>
+    </Manufacturer>
+  </ManufacturerData>
+</KNX>

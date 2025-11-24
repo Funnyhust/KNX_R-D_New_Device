@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KNX xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedBy="ETS5" ToolVersion="5.7.743.36956" xmlns="http://knx.org/xml/project/20">
+  <ManufacturerData>
+    <Manufacturer RefId="M-00FA">
+      <Hardware>
+        <Hardware Id="M-00FA_H-2023-1" Name="H8I8O" SerialNumber="2023" VersionNumber="1" BusCurrent="10" HasIndividualAddress="true" HasApplicationProgram="true" RFRxCapabilities="Ready" RFTxCapabilities="Ready">
+          <Products>
+            <Product Id="M-00FA_H-2023-1_P-H8I8O" Text="H8I8O" OrderNumber="H8I8O" IsRailMounted="false" DefaultLanguage="en-US" Hash="zcrltrB3lp7DGlvVxrNX9C9cv18=">
+              <RegistrationInfo RegistrationStatus="Registered" RegistrationSignature="oFb2GCK9Shsyzi6bUlimQftwzb/w7SjEFlyWlzLczhkFccnF1xGvMCSXtfI/E9uk9GnO+EethjZLUDuY9cof5A0iIQOxuEiqANOO87UXz4gweUSHAj1l4/D2KRnLCRKQTY8b1uKew7gqL+/OwcVykNYFVKQI/ktEQfDxfs/YIPA=" />
+            </Product>
+          </Products>
+          <Hardware2Programs>
+            <Hardware2Program Id="M-00FA_H-2023-1_HP-07E7-01-A46D" MediumTypes="MT-0" Hash="67C/Y5CldFD2egNLJ+FnwN7WZRE=">
+              <ApplicationProgramRef RefId="M-00FA_A-07E7-01-A46D" />
+              <RegistrationInfo RegistrationStatus="Registered" RegistrationNumber="0001/11" RegistrationSignature="v0jUhLuFl4ypFIDwwiwpuWGASF+VGa3+DZ4dKUohZMQN3pcOMqRrN5yWS6rC8KWDlDalwn321/VykabmYiuoS6OPr3qD99IvWzG3uBvQH4FJON91qt1zk8XrFmMFAe3r/3/4w1dAmqZAYGqUEciH8m7YpqGUV1fp59krlJYHlhU=" />
+            </Hardware2Program>
+          </Hardware2Programs>
+        </Hardware>
+      </Hardware>
+      <Languages />
+    </Manufacturer>
+  </ManufacturerData>
+</KNX>

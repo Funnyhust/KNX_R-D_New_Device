@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KNX xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" CreatedBy="ETS5" ToolVersion="5.7.743.36956" xmlns="http://knx.org/xml/project/20">
+  <ManufacturerData>
+    <Manufacturer RefId="M-00FA">
+      <Catalog>
+        <CatalogSection Id="M-00FA_CS-1" Name="Geräte" Number="1" DefaultLanguage="en-US">
+          <CatalogItem Id="M-00FA_H-2023-1_HP-07E7-01-A46D_CI-H8I8O-1" Name="H8I8O" Number="1" ProductRefId="M-00FA_H-2023-1_P-H8I8O" Hardware2ProgramRefId="M-00FA_H-2023-1_HP-07E7-01-A46D" DefaultLanguage="en-US" />
+        </CatalogSection>
+      </Catalog>
+      <Languages />
+    </Manufacturer>
+  </ManufacturerData>
+</KNX>
